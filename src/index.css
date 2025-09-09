@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rosa-pastel: #FFD6E8;
+  --lilas-claro: #EAD8FF;
+  --roxo-suave: #C8A2FF;
+  --roxo-escuro: #5B2A86;
+  --rosa-vibrante: #FF84C1;
+  --off-white: #FFF8F5;
+  --preto-suave: #222222;
+  --font-title: 'Bangers', cursive;
+  --font-subtitle: 'Poppins', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--off-white);
+  color: var(--preto-suave);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  color: var(--roxo-escuro);
+}
+
+.btn-primary {
+  @apply bg-roxo-escuro text-white px-6 py-3 rounded-xl font-poppins font-semibold text-base transition-all duration-300 hover:bg-rosa-vibrante hover:shadow-lg hover:shadow-roxo-escuro/20;
+}
+
+.btn-secondary {
+  @apply border-2 border-roxo-suave text-roxo-escuro px-6 py-3 rounded-xl font-poppins font-semibold text-base transition-all duration-300 hover:bg-roxo-suave hover:text-white;
+}
+
+.container {
+  @apply max-w-7xl mx-auto px-6;
+}
+
+.section-padding {
+  @apply py-20;
+}
+
+.card {
+  @apply bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--lilas-claro) 0%, var(--rosa-pastel) 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--roxo-escuro), var(--rosa-vibrante));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
